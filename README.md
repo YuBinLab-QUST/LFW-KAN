@@ -16,7 +16,7 @@ We evaluate our model on four public benchmark datasets:
 
 ### 1. Download Sources
 *   **DTA (Davis & KIBA)**: Download the standard raw data from the [DeepDTA repository data folder](https://github.com/hkmztrk/DeepDTA/tree/master/data).
-*   **DTI (Human & C. elegans)**: Download the original `data.txt` files from the [CPI_prediction repository dataset folder](https://github.com/masashitsubaki/CPI_prediction/tree/master/dataset). 
+*   **DTI (*Human* & *C. elegans*)**: Download the original `data.txt` files from the [CPI_prediction repository dataset folder](https://github.com/masashitsubaki/CPI_prediction/tree/master/dataset). 
 
 ### 2. Data Formatting (CSV)
 After downloading the raw files, you need to convert them into `.csv` format and place them in the `./data` directory. 
@@ -31,7 +31,7 @@ CC(=O)OC1=...,MSPLNQ...,5.2
 
 *(Note: `Affinity` refers to Kd for Davis and KIBA score for KIBA. If you are using pKd, ensure the conversion `pKd = -log10(Kd / 1e9)` is applied before training).*
 
-**For DTI (Human / C. elegans):**
+**For DTI (*Human* / *C. elegans*):**
 
 The original files (`data.txt`) are space or tab-separated with three columns: `[SMILES] [Protein Sequence] [Label]`. You can parse them using standard `pandas.read_csv('data.txt', sep='\s+', header=None)` and save them as CSV with the following headers:
 
